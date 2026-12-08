@@ -1,0 +1,18 @@
+MAINFRAME - Rockbox theme for iPod Video / 5th gen Classic (Rockbox 4.0)
+
+1. Plug in the iPod and turn on hidden files on your computer
+   (Windows: View > Show > Hidden items, Mac: Cmd + Shift + .).
+2. Copy the .rockbox folder onto the iPod and MERGE it with the existing one.
+   Do not replace it.
+3. It only adds new files: themes/mainframe.cfg, wps/mainframe.*,
+   wps/mainframe/ (images), backdrops/mainframe.bmp and fonts/*Mainframe*.
+4. Eject the iPod.
+5. On the iPod: Settings > Theme Settings > Browse Theme Files > mainframe
+
+To go back to your old theme, pick it in the same menu.
+
+NOTES
+- Album art comes from art embedded in your music files or a cover.jpg /
+  folder.jpg in the album folder.
+- Tip: Settings > General Settings > File View > Show Files > "Supported"
+  hides cover.jpg files in the file browser.
